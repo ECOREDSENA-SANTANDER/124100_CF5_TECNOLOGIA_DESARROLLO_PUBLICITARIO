@@ -7,7 +7,7 @@
     .row.justify-content-center
       .col-lg-12.mb-5
         figure
-          img(src="@/assets/curso/temas/sintesis.svg", alt="alt")
+          img(src="@/assets/curso/temas/sintesis.svg", alt='El diagrama presenta la síntesis del componente formativo "Estrategia creativa", que aborda las diferentes temáticas implícitas, desde el concepto de creatividad, el proceso creativo y sus técnicas, el desarrollo de la estrategia creativa, entre otros.')
       .col-auto
         a.anexo.mb-5(:href="obtenerLink('/downloads/Sintesis.pdf')" target="_blank")
           .anexo__icono

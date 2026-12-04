@@ -8,7 +8,7 @@
       h1 Desarrollo de la estrategia
     .row.justify-content-center.align-items-center.mb-5
       .col-sm-12.col-lg-1.d-none.d-lg-block
-        img(src='@/assets/curso/temas/tema5/img1.svg', alt='')
+        img(src='@/assets/curso/temas/tema5/img1.svg')
       .col-sm-12.col-lg-11
         p.mb-0 La estrategia creativa es un proceso de desarrollo de ideas para la comunicación publicitaria, busca que la interacción entre el cliente y la marca sea lo más efectiva posible. Además, incluye varios elementos: objetivos, #[i target] comunicacional y concepto creativo. 
     Separador
@@ -32,13 +32,13 @@
         p Tipos de objetivos, de acuerdo con el post publicado por el sitio web publicidad y promoción (2010):
 
       .col-sm-12.col-lg-3.d-none.d-lg-block
-        img(src='@/assets/curso/temas/tema5/img2.png', alt='')
+        img(src='@/assets/curso/temas/tema5/img2.png')
 
     TabsC.color-secundario.mb-5
       .p-4(titulo="Objetivos de <i>marketing</i>")
         .row.justify-content-center.align-items-center.mb-5
           .col-sm-12.col-lg-6.d-none.d-lg-block
-            img(src='@/assets/curso/temas/tema5/img3.svg', alt='')
+            img(src='@/assets/curso/temas/tema5/img3.svg')
             
           .col-sm-12.col-lg-6
             p Básicamente hay tres grandes grupos generales de objetivos de #[i marketing]. Estos son:
@@ -61,7 +61,7 @@
       .p-4(titulo="Objetivos de comunicación")
         .row.justify-content-center.align-items-center.mb-5
           .col-sm-12.col-lg-6.d-none.d-lg-block
-            img(src='@/assets/curso/temas/tema5/img4.svg', alt='')
+            img(src='@/assets/curso/temas/tema5/img4.svg')
             
           .col-sm-12.col-lg-6
             ul.lista-ul.mb-5
@@ -75,7 +75,7 @@
       .p-4(titulo="Objetivos de medios")
         .row.justify-content-center.align-items-center.mb-5
           .col-sm-12.col-lg-6.d-none.d-lg-block
-            img(src='@/assets/curso/temas/tema5/img5.svg', alt='')
+            img(src='@/assets/curso/temas/tema5/img5.svg')
             
           .col-sm-12.col-lg-6
             p Este tipo de objetivos están relacionados directamente con la planificación de acciones #[i Above The Line] (ABT), acciones en medios masivos. Estos objetivos esencialmente son tres:
@@ -98,7 +98,7 @@
       .p-4(titulo="Objetivos <i>Below The Line</i> (BTL)")
         .row.justify-content-center.align-items-center.mb-5
           .col-sm-12.col-lg-6.d-none.d-lg-block
-            img(src='@/assets/curso/temas/tema5/img6.svg', alt='')
+            img(src='@/assets/curso/temas/tema5/img6.svg')
             
           .col-sm-12.col-lg-6
             p Este tipo de objetivos están directamente ligados a conseguir efectos en personas específicas y no en un campo masivo de universos, ya que las acciones BTL tienen como misión acercarse en forma directa e individual a cada individuo de nuestro plan de acción. Estos objetivos son:
@@ -129,7 +129,7 @@
         p.mb-0 A continuación, se indica el proceso para realizar el #[i target] comunicacional:
       
       .col-sm-12.col-lg-4.d-none.d-lg-block
-        img(src='@/assets/curso/temas/tema5/img7.png', alt='')
+        img(src='@/assets/curso/temas/tema5/img7.png')
     .d-flex.mb-4.align-items-center
         img.w-card-icon(src="@/assets/curso/temas/tema3/img51.svg")
         .bg9.py-2.w-card-text.fw-bold Segmentación del mercado
@@ -147,7 +147,7 @@
           
     .row.justify-content-center.align-items-center.mb-5
       .col-sm-12.col-lg-4.d-none.d-lg-block
-        img(src='@/assets/curso/temas/tema5/img9.svg', alt='')
+        img(src='@/assets/curso/temas/tema5/img9.svg')
 
       .col-sm-12.col-lg-8
         p Con esta información es hora de tomar decisiones en cuanto a cuál o cuáles serán los #[i targets] comunicacionales. En este punto hay que tener en cuenta varios aspectos: el presupuesto de la campaña, si este es limitado es posible que deba realizarse un solo modelo de anuncio que abarque todo el mercado objetivo; las características del mercado al que va dirigida la campaña, en el caso del ejemplo es necesario preguntarse si existen coincidencias psicográficas en las mujeres de 20 a 35 años que se puedan incluir en un anuncio y las identifique a ambas, o en el desarrollo del mensaje incluir temáticas que sean compatibles con todas.
@@ -158,10 +158,10 @@
     .row.justify-content-center.align-items-center.mb-5
       .col-sm-12.col-lg-8
         p.mb-3 En el ejemplo de las mujeres de 20 a 35 años se pueden encontrar varias diferencias que las separan en cuanto a prioridades, estilo de vida y motivaciones, temas muy relevantes para un proceso de comunicación.
-        p.mb-3 Una mujer de 20 años está comenzando a vivir, posiblemente está estudiando una carrerea o abriéndose paso en el mundo laboral; si bien tiene relaciones sentimentales, tal vez no sea una prioridad el tener hijos, casarse y conformar una familia, puesto que sus motivaciones serán pasarla bien con sus amigos, divertirse, salir, viajar o conocer. Sus principales preocupaciones radican en qué ponerse, con quién y a dónde ir de fiesta, ganar el semestre de la universidad y cumplir con algunas obligaciones en el hogar, que aún comparte con sus padres.
+        p.mb-3 Una mujer de 20 años está comenzando a vivir, posiblemente está estudiando una carrera o abriéndose paso en el mundo laboral; si bien tiene relaciones sentimentales, tal vez no sea una prioridad el tener hijos, casarse y conformar una familia, puesto que sus motivaciones serán pasarla bien con sus amigos, divertirse, salir, viajar o conocer. Sus principales preocupaciones radican en qué ponerse, con quién y a dónde ir de fiesta, ganar el semestre de la universidad y cumplir con algunas obligaciones en el hogar, que aún comparte con sus padres.
         p.mb-0 La mujer de 35 años, por su parte tiene otras motivaciones, si bien quiere viajar y conocer, tal vez sus expectativas sean mayores en función de su capacidad de endeudamiento; a esta edad por lo general ya se tienen hijos y una familia conformada, sus prioridades por lo tanto son sus hijos, esposo y hogar. A los 35 quizás se tengan mayores responsabilidades laborales, lo que implica un estilo de vida más atareado y complejo; situación que puede variar de acuerdo con el estrato social, situación que debe ser de análisis.
       .col-sm-12.col-lg-4.d-none.d-lg-block
-        img(src='@/assets/curso/temas/tema5/img10.png', alt='')
+        img(src='@/assets/curso/temas/tema5/img10.png')
     .row.justify-content-center.mb-5
       .col-sm-12.col-lg-7
         .cajon.color-acento-contenido.p-5.mb-cus
@@ -180,7 +180,7 @@
       h4  Descripción del #[i target]  
     .row.justify-content-center.align-items-center.mb-5
       .col-sm-12.col-lg-4.d-none.d-lg-block
-        img(src='@/assets/curso/temas/tema5/img12.svg', alt='')
+        img(src='@/assets/curso/temas/tema5/img12.svg')
       .col-sm-12.col-lg-8
         p La redacción del #[i target] comunicacional es descriptiva, de esta forma facilita el proceso creativo, toda vez que se trata de contar la historia del mercado objetivo. Al desarrollo de este proceso se le llamará: “una semana en la vida de…”; una semana porque durante este tiempo se puede describir en casi todos los aspectos el estilo de vida del #[i target], agregándole algunos elementos que se pueden incorporar dentro de la misma historia como los sueños, deseos, proyectos y datos de compra y consumo.
         .cajon.color-acento-contenido.p-4
@@ -189,19 +189,19 @@
     p.mb-5 Una vez se ha dado un nombre a la protagonista, es necesario comenzar a describir el día a día de la persona, incluyendo todos los detalles posibles: hora de levantarse, qué hace inmediatamente abre sus ojos, cuántas veces suena la alarma, si se baña inmediatamente, qué hace en el baño, si cepilla los dientes mientras se baña o cuando sale, etc. Entre más detalles se mencionen, mayores posibilidades habrá de realizar una estrategia creativa exitosa. La descripción debe incluir toda la rutina, hasta que se acuesta nuevamente.
     .row.justify-content-center.align-items-center.mb-5
       .col-sm-12.col-lg-4.d-none.d-lg-block
-        img(src='@/assets/curso/temas/tema5/img15.png', alt='')
+        img(src='@/assets/curso/temas/tema5/img15.png')
 
       .col-sm-12.col-lg-8
         .row.justify-content-center.align-items-center.mb-4
           .col-sm-12.col-lg-2.d-none.d-lg-block
-            img.w-75.m-auto(src='@/assets/curso/temas/tema5/img13.svg', alt='')
+            img.w-75.m-auto(src='@/assets/curso/temas/tema5/img13.svg')
           .col-sm-12.col-lg-10
             p.mb-0 Tal vez la rutina sea muy similar entre semana, pero de acuerdo con las investigaciones es importante tener en cuenta todas las actividades que el grupo seleccionado realice.
         .cajon.color-secundario.p-4.mb-4
             p.mb-0 #[b Por ejemplo:]  se encontró que este tipo de mujeres van al gimnasio tres veces por semana o están realizando cursos de arte una vez por semana, acuden al salón de belleza los miércoles o lo hacen cada 15 días; todos los detalles deben incluirse.
         .row.justify-content-center.align-items-center.mb-4
           .col-sm-12.col-lg-2.d-none.d-lg-block
-            img.w-75.m-auto(src='@/assets/curso/temas/tema5/img14.svg', alt='')
+            img.w-75.m-auto(src='@/assets/curso/temas/tema5/img14.svg')
           .col-sm-12.col-lg-10
             p.mb-0 El fin de semana, por lo general hay un cambio de rutina, puede ser que estén realizando estudios de postgrado o actividades deportivas y recreativas. Los planes, proyectos e intereses deben incluirse en la historia como situaciones del día a día.
         .cajon.color-acento-botones.p-4.mb-4
@@ -321,7 +321,7 @@
         p El racional creativo es un documento que recoge toda la información anterior en una idea concreta; es decir, es la idea en sí, descrita y estructurada. Para su desarrollo es necesario tener en cuenta todos los elementos de la estrategia: descripción del mercado objetivo, #[i target] comunicacional y concepto creativo.
         p.mb-0 Adicionalmente, el racional creativo debe tener dentro de su base dos elementos inspiradores que tal vez se hayan detectado en el proceso de investigación y desarrollo del #[i target] comunicacional; la propuesta de valor y el #[i key insight].
       .col-sm-12.col-lg-2.d-none.d-lg-block
-            img(src='@/assets/curso/temas/tema5/img38.svg', alt='')
+            img(src='@/assets/curso/temas/tema5/img38.svg')
     //.fullview-2
       .row.justify-content-center.align-items-center.mb-5.p-5
         .col-sm-12.col-lg-3.d-none.d-lg-block
@@ -377,29 +377,29 @@
           PasosB.color-secundario
             .row.mt-5.justify-content-center.align-items-center(titulo="Paso 1")
               .col-sm-12.col-lg-3.d-none.d-lg-block
-                img(src='@/assets/curso/temas/tema5/img28.png', alt='')
+                img(src='@/assets/curso/temas/tema5/img28.png')
               .col-sm-12.col-lg-6
                 p Descubriendo la forma del cómo el consumidor se percibe y concibe a sí mismo.
             .row.mt-5.justify-content-center.align-items-center(titulo="Paso 2")
               .col-sm-12.col-lg-3.d-none.d-lg-block
-                img(src='@/assets/curso/temas/tema5/img29.png', alt='')
+                img(src='@/assets/curso/temas/tema5/img29.png')
               .col-sm-12.col-lg-6
                 p Analizar el mercado tal como el consumidor lo percibe. Esto es, mirar el mercado por y desde el consumidor.
             .row.mt-5.justify-content-center.align-items-center(titulo="Paso 3")
               .col-sm-12.col-lg-3.d-none.d-lg-block
-                img(src='@/assets/curso/temas/tema5/img30.png', alt='')
+                img(src='@/assets/curso/temas/tema5/img30.png')
               .col-sm-12.col-lg-6
                 p Explorando la psicología profunda del consumo y el rol simbólico que ésta tiene para el consumidor.
             .row.mt-5.justify-content-center.align-items-center(titulo="Paso 4")
               .col-sm-12.col-lg-3.d-none.d-lg-block
-                img(src='@/assets/curso/temas/tema5/img31.png', alt='')
+                img(src='@/assets/curso/temas/tema5/img31.png')
               .col-sm-12.col-lg-6
                 p Indagando, observando, escuchando y explorando. El #[i insight] no aparece fácilmente: hay que encontrarlo. La mejor manera de hacerlo es estando en contacto permanente y en forma profunda con nuestros consumidores.
             .row.mt-5.justify-content-center.align-items-center(titulo="Paso 5")
               .col-sm-12.col-lg-3.d-none.d-lg-block
-                img(src='@/assets/curso/temas/tema5/img32.png', alt='')
+                img(src='@/assets/curso/temas/tema5/img32.png')
               .col-sm-12.col-lg-6
-                p Usando el olfato e intuición psicológica. Un #[i consumer  insight] tiene tanto de intuición como de hechos fácticos. (Roig, 2011)
+                p Usando el olfato e intuición psicológica. Un #[i consumer  insight] tiene tanto de intuición como de hechos fácticos. (Roig, 2011).
     p Émile Durkheim a mediados del siglo XIX creó el método decir, sentir, actuar; muy eficaz para el hallazgo de #[i insights]; el cual, se representa a través de lo indicado por #[i Consumer truth] (2020):
     .fullview-3.p-4.mb-5
       .tarjeta.tarjeta--white.m-4.p-4
@@ -407,21 +407,21 @@
           .row.justify-content-center.align-items-center.mb-5
             .col-sm-12.col-lg-6
               h4 El decir del consumidor - técnicas facilitadoras: 
-              p.mb-0 Trata de técnicas basadas en el decir del consumidor (expresión, ideas, conceptos, creencias en torno al consumo). A través de juegos de palabras, asociación de ideas, #[i brainstorming], #[i collage] de imágenes y otras tareas creativas, el consumidor es ayudado en su proceso de enunciar el porqué de su consumo y la relación estrecha que tiene (o no tiene) con los productos.
+              p.mb-0 Trata de técnicas basadas en el decir del consumidor (expresión, ideas, conceptos, creencias en torno al consumo). A través de juegos de palabras, asociación de ideas, #[i brainstorming], #[i collage] de imágenes y otras tareas creativas, el consumidor es ayudado en su proceso de enunciar el por qué de su consumo y la relación estrecha que tiene (o no tiene) con los productos.
             .col-sm-12.col-lg-4.d-none.d-lg-block
-              img(src='@/assets/curso/temas/tema5/img34.png', alt='')
+              img(src='@/assets/curso/temas/tema5/img34.png')
           .row.justify-content-center.align-items-center.mb-5
             .col-sm-12.col-lg-6
               h4 El sentir del consumidor – técnicas proyectivas:
               p.mb-0 Trata de técnicas basadas en el sentir del consumidor (sentimientos y emociones profundas que despierta y suscita el consumo). Mediante técnicas basadas en conflictos emocionales, a través de frases/historias incompletas, etc; se logran obtener profundas expresiones emocionales que subyacen el consumo que a menudo son “constreñidas” por el uso de la razón y el imperio de la lógica.
             .col-sm-12.col-lg-4.d-none.d-lg-block
-              img(src='@/assets/curso/temas/tema5/img35.png', alt='')
+              img(src='@/assets/curso/temas/tema5/img35.png')
           .row.justify-content-center.align-items-center.mb-5
             .col-sm-12.col-lg-6
               h4 El actuar del consumidor – técnicas etnográficas:
               p.mb-0 Trata de técnicas basadas en el hacer (la acción de compra y consumo). El consumidor es observado en su contexto natural y hábitat para observar “#[i in situ]” el comportamiento cotidiano, las dinámicas y rituales del consumo. Se basan en el fundamento que el consumidor suele decir una cosa y hacer otra, entonces es necesario acudir a la observación y no solo a la declaración. Entre estas técnicas se aplican el “Acompañamiento”, “#[i One day in the life]”, “Observación Participante”, “#[i In Home Visit]”, “#[i Shopper Trips]”, entre otras.
             .col-sm-12.col-lg-4.d-none.d-lg-block
-              img(src='@/assets/curso/temas/tema5/img36.png', alt='')
+              img(src='@/assets/curso/temas/tema5/img36.png')
     p.mb-5 Como complemento del proceso de identificación de #[i insights], se recomienda aplicar la pirámide de los #[i insights] que se basa en el trabajo de Mohan Sawhney (2003). #[i Research that Produces Consumer Insights]:
     .row.justify-content-center.mb-5
       .col-sm-12.col-md-6.col-lg-4.bg11.px-5.py-3

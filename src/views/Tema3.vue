@@ -10,28 +10,28 @@
     p.mb-5 Algunas de las principales características del proceso creativo son:
     .row.justify-content-between.align-items-center.mb-5
       .col-sm-12.col-md-6.col-lg-3.justify-content-center.mx-0.px-2
-        .bg2.px-1.py-3.h-card.mb-cus
+        .bg2.px-1.py-3.hcus-2.mb-cus
           .row.justify-content-center.align-items-center.my-4
             .col-lg-4.d-none.d-lg-block
               img.h-card-img(src='@/assets/curso/temas/tema3/img1.svg')
           h4.title-card.bg3.mx-2.text-white Fluidez
           p.mt-4.text-center.mx-2 Esta característica se refiere a la capacidad de generar ideas de manera abundante y rápida; para desarrollar una gran idea, es necesario tener cientos de ellas.
       .col-sm-12.col-md-6.col-lg-3.justify-content-center.mx-0.px-2
-        .bg2.px-1.py-3.h-card.mb-cus
+        .bg2.px-1.py-3.hcus-2.mb-cus
           .row.justify-content-center.align-items-center.my-4
             .col-lg-4.d-none.d-lg-block
               img.h-card-img(src='@/assets/curso/temas/tema3/img2.svg')
           h4.title-card.bg4.mx-2 Flexibilidad
           p.mt-4.text-center.mx-2 El desarrollo creativo implica el poder de la adaptación, las ideas pueden llegar desde cualquier dirección y es necesario tener la capacidad de tomar una alternativa y convertirla en solución. La flexibilidad implica también el rechazo de ideas valiosas que por una u otras circunstancias pierden aplicabilidad. El creativo debe ser flexible para poder adaptar cualquiera de ellas de la forma más adecuada posible para generar soluciones eficientes.
       .col-sm-12.col-md-6.col-lg-3.justify-content-center.mx-0.px-2
-        .bg2.px-1.py-3.h-card.mb-cus
+        .bg2.px-1.py-3.hcus-2.mb-cus
           .row.justify-content-center.align-items-center.my-4
             .col-lg-4.d-none.d-lg-block
               img.h-card-img(src='@/assets/curso/temas/tema3/img3.svg')
           h4.title-card.bg3.mx-2.text-white Originalidad
           p.mt-4.text-center.mx-2 La originalidad no se refiere necesariamente a que algo es único o irrepetible, las ideas originales pueden darse también a través de la forma como se llevan a cabo o se presentan, aquí es donde se hace presente el pensamiento lateral; es decir, pensar de una forma un poco diferente de lo que pensaría el común de la gente, entendido como la realización de acciones con otras versiones diferentes.
       .col-sm-12.col-md-6.col-lg-3.justify-content-center.mx-0.px-2
-        .bg2.px-1.py-3.h-card.mb-cus
+        .bg2.px-1.py-3.hcus-2.mb-cus
           .row.justify-content-center.align-items-center.my-4
             .col-lg-4.d-none.d-lg-block
               img.h-card-img(src='@/assets/curso/temas/tema3/img4.svg')
@@ -39,7 +39,7 @@
           p.mt-4.text-center.mx-2 En ocasiones, el llevar a cabo una idea es más complejo que plantearla; por ello, el creativo debe ser también un realizador de ella y saber acudir a los recursos disponibles para llevarla a cabo. Muchas veces es en su ejecución, en donde esta se convierte en grande y es en ese momento, donde el profesional debe tener la capacidad de tomar cualquier idea, transformarla, mejorarla y generar con ella soluciones innovadoras.
     .row.justify-content-center.align-items-center.mb-5
       .col-sm-12.col-lg-4.d-none.d-lg-block
-        img(src='@/assets/curso/temas/tema3/img5.svg', alt='')
+        img(src='@/assets/curso/temas/tema3/img5.svg')
       .col-sm-12.col-lg-8
         p.mb-4 Para llevar a cabo el proceso creativo, es importante contar con toda la información posible del problema que se busca solucionar, así como tener claro que la creatividad no es un chispazo que llega de la nada generando ideas asombrosas; por el contrario, implica un diagnóstico previo de las situaciones para las que se están generando ideas, ya que suena imposible pensar en algo que no se conoce o de lo que no se sabe nada. Es por esto por lo que, en campos como publicidad, el diseño o la producción audiovisual, el primer paso para el desarrollo creativo sea el #[i brief].
         .cajon.color-secundario.p-4
@@ -51,9 +51,9 @@
     .row.justify-content-center.mb-5
       .col-sm-12.col-lg-8
         p Las técnicas creativas implican el desarrollo de métodos que permiten analizar las situaciones desde diferentes aspectos. Para la mayoría de las personas es complicado pensar lateralmente; es decir, salir de lo convencional y proponer soluciones prácticas, pero no comunes. Estas técnicas incentivan el pensamiento disruptivo, la creación de nuevas ideas, el mejoramiento de las ya existentes o la adecuación de soluciones anteriores a problemas actuales.
-        p A continuación, se indican las técnicas más utilizadas para estimular la producción de ideas y su evaluación, de acuerdo con los descrito por la Fundación Neuronilla para la Creatividad y la Innovación (2020):
+        p A continuación, se indican las técnicas más utilizadas para estimular la producción de ideas y su evaluación, de acuerdo con lo descrito por la Fundación Neuronilla para la Creatividad y la Innovación (2020):
       .col-sm-12.col-lg-4.d-none.d-lg-block
-        img(src='@/assets/curso/temas/tema3/img6.svg', alt='')
+        img(src='@/assets/curso/temas/tema3/img6.svg')
     .d-flex.align-items-center.my-5
         img.w-card-icon(src="@/assets/curso/temas/tema3/img51.svg")
         .bg9.py-2.w-card-text.fw-bold Lluvia de ideas o #[i brainstorming] 
@@ -61,7 +61,7 @@
 
     .row.justify-content-center.mb-5
       .col-sm-12.col-lg-4.d-none.d-lg-block
-          img(src='@/assets/curso/temas/tema3/img7.png', alt='')
+          img(src='@/assets/curso/temas/tema3/img7.png')
       .col-sm-12.col-lg-8
         ul.lista-ul.mb-5
           li 
@@ -154,7 +154,7 @@
     p Es una técnica combinatoria de ideación creativa consistente en descomponer un concepto o problema en sus elementos esenciales o estructuras básicas. Con sus rasgos o atributos se construye una matriz que nos permitirá multiplicar las relaciones entre tales partes. Así pues, en su forma más básica, el análisis morfológico no es más que la generación de ideas por medio de una matriz. Se realiza llevando a cabo los siguientes pasos:
     .row.justify-content-center.mb-5
       .col-sm-12.col-lg-4.d-none.d-lg-block
-        img(src='@/assets/curso/temas/tema3/img9.png', alt='')
+        img(src='@/assets/curso/temas/tema3/img9.png')
       .col-sm-12.col-lg-8
         .tarjeta.bgimg2.p-4.mb-5
           PasosB.color-secundario
@@ -162,23 +162,23 @@
               .col-sm-12.col-lg-6
                 h5 Especificar el problema u objetivo.
               .col-sm-12.col-lg-4.d-none.d-lg-block
-                img(src='@/assets/curso/temas/tema3/img10.png', alt='')
+                img(src='@/assets/curso/temas/tema3/img10.png')
             .row.mt-5.justify-content-center(titulo="Paso 2")
               .col-sm-12.col-lg-6
                 h5 Seleccionar los parámetros del problema.
                 p.mb-0 Para determinar si un parámetro es lo suficientemente importante para añadirlo, hay que preguntarse: “¿Seguiría existiendo el problema sin el parámetro que estoy pensando para la matriz?”.
               .col-sm-12.col-lg-4.d-none.d-lg-block
-                img(src='@/assets/curso/temas/tema3/img11.png', alt='')
+                img(src='@/assets/curso/temas/tema3/img11.png')
             .row.mt-5.justify-content-center(titulo="Paso 3")
               .col-sm-12.col-lg-6
                 h5 Hacer una lista de las variaciones.
-                p.mb-0 Debajo de cada parámetro hay que relacionar tantas variaciones como se deseen. El número y variaciones determinarán la complejidad de la matriz. Generalmente, es más fácil encontrar ideas nuevas dentro de un marco sencillo que de uno complejo. Por ejemplo, una matriz con diez parámetros, cada uno de los cuales tienen diez variaciones y produce 10.000 millones de combinaciones potenciales.
+                p.mb-0 Debajo de cada parámetro hay que relacionar tantas variaciones como se deseen. El número y variaciones determinarán la complejidad de la matriz. Generalmente, es más fácil encontrar ideas nuevas dentro de un marco sencillo que de uno complejo. Por ejemplo, una matriz con diez parámetros, cada uno de los cuales tiene diez variaciones y produce 10.000 millones de combinaciones potenciales.
               .col-sm-12.col-lg-4.d-none.d-lg-block
-                img(src='@/assets/curso/temas/tema3/img12.png', alt='')
+                img(src='@/assets/curso/temas/tema3/img12.png')
             .row.justify-content-center(titulo="Paso 4")
               .col-sm-12.col-lg-10
                 h5 Probar combinaciones diferentes.
-                p Cuando la matriz esté terminada, hay que hacer recorridos al azar a través de los parámetros y variaciones, seleccionando uno o más de cada columna y luego combinarlos de formas completamente nuevas. Se pueden examinar todas las combinaciones de la matriz para ver la manera en que afectan al problema. Si se está trabajando con una que contiene diez o más parámetros, puede que sea útil examinar toda la matriz al azar y luego ir restringiendo gradualmente a porciones que padezcan especialmente fructíferas.
+                p Cuando la matriz esté terminada, hay que hacer recorridos al azar a través de los parámetros y variaciones, seleccionando uno o más de cada columna y luego combinarlos de formas completamente nuevas. Se pueden examinar todas las combinaciones de la matriz para ver la manera en que afectan al problema. Si se está trabajando con una que contiene diez o más parámetros, puede que sea útil examinar toda la matriz al azar y luego ir restringiendo gradualmente a porciones que parezcan especialmente fructíferas.
                 p Es una técnica muy adecuada para generar ideas en un trabajo exploratorio, pero también se distingue por su complejidad para realizarla. Es muy apropiada para:
                 ul.lista-ul
                   li.d-flex 
@@ -248,13 +248,13 @@
         .bg9.py-2.w-card-text.fw-bold Analogías
     .row.justify-content-center.mb-5.mb-cus
       .col-sm-12.col-lg-8
-        p Consiste en resolver un problema mediante un rodeo: en vez de atacar de frente se compara ese problema o situación con otra cosa. Gordon, creador de la Sinéctica (método creativo basado en el uso de las analogías), insistía en que...
+        p Consiste en resolver un problema mediante un rodeo: en vez de atacar de frente se compara ese problema o situación con otra cosa. Gordon, creador de la Sinéctica (método creativo basado en el uso de las analogías), insistía en que:
         .cajon.color-acento-contenido.p-4.mb-4
           p.mb-0.px-4 "Se trata de poner en paralelo mediante este mecanismo unos hechos, unos conocimientos o unas disciplinas distintas".
         p Por ejemplo, un problema empresarial lo intentamos resolver buscando algún problema análogo en otras disciplinas: en la biología, en la historia, en un deporte colectivo, etc.
         p Se realiza de la siguiente forma:
       .col-sm-12.col-lg-4.d-none.d-lg-block
-        img(src='@/assets/curso/temas/tema3/img14.png', alt='')
+        img(src='@/assets/curso/temas/tema3/img14.png')
     
     .row.justify-content-center.mb-5
       .col-sm-12.col-md-6.col-lg-4.mb-cus
@@ -367,32 +367,32 @@
                 td Plantas
     .row.justify-content-center.align-items-center.mb-5
       .col-sm-12.col-md-6.col-lg-4.mb-cus
-        .row.justify-content-center.align-items-center.mb-0.bgimg4.p-4.h-card-02
+        .row.justify-content-center.align-items-center.mb-0.bgimg4.p-4.hcus-3
           .col-sm-12.col-lg-4
             img.w-img-01.m-auto(src='@/assets/curso/temas/tema3/img23.svg')
           .col-sm-12.col-lg-8
             p.mb-0 #[b Nuevas ideas: ] juegos acuáticos, juegos portátiles, monitores (niñeros e instructores), juegos de goma espuma y préstamo de juegos. 
       .col-sm-12.col-md-6.col-lg-4.px-4-cus.mb-cus
-        .row.justify-content-center.align-items-center.mb-0.bgimg4.p-4.h-card-02
+        .row.justify-content-center.align-items-center.mb-0.bgimg4.p-4.hcus-3
           .col-sm-12.col-lg-4
             img.w-img-01.m-auto(src='@/assets/curso/temas/tema3/img24.svg')
           .col-sm-12.col-lg-8
-            p.mb-0 #[b Conectamos:] la idea resultante está inspirada por esos cruces, pero no tiene porqué incluir todos los aspectos del cruce.
+            p.mb-0 #[b Conectamos:] la idea resultante está inspirada por esos cruces, pero no tiene por qué incluir todos los aspectos del cruce.
       .col-sm-12.col-md-6.col-lg-4.mb-cus
-        .row.justify-content-center.align-items-center.mb-0.bgimg4.p-4.h-card-02
+        .row.justify-content-center.align-items-center.mb-0.bgimg4.p-4.hcus-3
           .col-sm-12.col-lg-4
             img.w-img-01.m-auto(src='@/assets/curso/temas/tema3/img25.svg')
           .col-sm-12.col-lg-8
             p.mb-0 #[b Balancines – parques – plástico – plantas > idea:] contratar a monitores que den talleres de jardinería a los niños/as, (podrían ser personas jubiladas voluntarias). 
     .row.justify-content-center.align-items-center.mb-5
       .col-sm-12.col-md-6.col-lg-4
-        .row.justify-content-center.align-items-center.mb-0.bgimg4.p-4.h-card-03.mb-cus
+        .row.justify-content-center.align-items-center.mb-0.bgimg4.p-4.hcus-3
           .col-sm-12.col-lg-4
             img.w-img-01.m-auto(src='@/assets/curso/temas/tema3/img26.svg')
           .col-sm-12.col-lg-8
             p.mb-0 #[b Toboganes – niños – hierro – vallas  idea:] hacer que cualquier mobiliario o construcción urbana sea un espacio apto para el juego infantil como un tobogán en un puente, un columpio en cada parada de autobús, etc.
       .col-sm-12.col-md-6.col-lg-4.px-4-cus
-        .row.justify-content-center.align-items-center.mb-0.bgimg4.p-4.h-card-03
+        .row.justify-content-center.align-items-center.mb-0.bgimg4.p-4.hcus-3
           .col-sm-12.col-lg-4
             img.w-img-01.m-auto(src='@/assets/curso/temas/tema3/img27.svg')
           .col-sm-12.col-lg-8
@@ -414,45 +414,45 @@
             ul.lista-ul.lista-ul--separador
               li.d-flex 
                 i.fas.fa-check-circle.color-primario
-                span ¿Cuándo?, ¿Qué clase de?, ¿Con qué?
+                span ¿Cuándo?, ¿qué clase de?, ¿con qué?
               li.d-flex 
                 i.fas.fa-check-circle.color-primario
-                span ¿Por qué?, ¿Cuáles?, ¿En qué?
+                span ¿Por qué?, ¿cuáles?, ¿en qué?
               li.d-flex 
                 i.fas.fa-check-circle.color-primario
-                span ¿Qué?, ¿Para cuál?, ¿Acerca de qué?
+                span ¿Qué?, ¿para cuál?, ¿acerca de qué?
               li.d-flex 
                 i.fas.fa-check-circle.color-primario
-                span ¿Por medio de qué?, ¿Con quién?, ¿De qué?
+                span ¿Por medio de qué?, ¿con quién?, ¿de qué?
               li.d-flex 
                 i.fas.fa-check-circle.color-primario
-                span ¿Qué clase de?, ¿De dónde?, ¿Hacia dónde?
+                span ¿Qué clase de?, ¿de dónde?, ¿hacia dónde?
               li.d-flex 
                 i.fas.fa-check-circle.color-primario
-                span ¿Para qué?, ¿Por qué causa?, ¿Por cuánto tiempo?
+                span ¿Para qué?, ¿por qué causa?, ¿por cuánto tiempo?
               li.d-flex 
                 i.fas.fa-check-circle.color-primario
-                span ¿A quién?, ¿De quién?, ¿Más?
+                span ¿a quién?, ¿de quién?, ¿más?
           .col-lg-6
             ul.lista-ul.lista-ul--separador
               li.d-flex 
                 i.fas.fa-check-circle.color-primario
-                span ¿Para quién?, ¿Cómo?, ¿Más a menudo?
+                span ¿Para quién?, ¿cómo?, ¿más a menudo?
               li.d-flex 
                 i.fas.fa-check-circle.color-primario
-                span ¿Quién?, ¿En qué medida?, ¿Menos?
+                span ¿Quién?, ¿en qué medida?, ¿menos?
               li.d-flex 
                 i.fas.fa-check-circle.color-primario
-                span ¿Todos?, ¿Cuánto?
+                span ¿Todos?, ¿cuánto?
               li.d-flex 
                 i.fas.fa-check-circle.color-primario
-                span ¿No todos?, ¿A qué distancia?, ¿Para qué?
+                span ¿No todos?, ¿a qué distancia?, ¿para qué?
               li.d-flex 
                 i.fas.fa-check-circle.color-primario
-                span ¿Importante?, ¿Dónde?, ¿De dónde?
+                span ¿Importante?, ¿dónde?, ¿de dónde?
               li.d-flex 
                 i.fas.fa-check-circle.color-primario
-                span ¿Otra vez?, ¿En qué otro lugar?, ¿Más difícil?
+                span ¿Otra vez?, ¿en qué otro lugar?, ¿más difícil?
               li.d-flex 
                 i.fas.fa-check-circle.color-primario
                 span ¿Cuántas veces?
@@ -490,23 +490,23 @@
     .d-flex.align-items-center.mb-4
         img.w-card-icon(src="@/assets/curso/temas/tema3/img51.svg")
         .bg9.py-2.w-card-text.fw-bold Listas  cruzadas
-    p.mb-0 Consiste en hallar ideas confrontando elementos lejanos entre sí, desde el punto de vista morfológico, sintáctico o utilitario para generar nuevas funciones, formas e ideas.
+    p.mb-0 Consiste en hallar ideas confrontando elementos lejanos entre sí, desde el punto de vista morfológico, sintáctico o utilitario, para generar nuevas funciones, formas e ideas.
     p Para el desarrollo de esta actividad de ejemplo, se requieren 3 columnas para realizar la misma cantidad de listados diferentes:
     .row.mt-5
       .col-sm-12.col-md-4.col-lg-4.mb-4
-        .tarjeta--boton.color-acento-contenido.p-4.text-center.h-card-04
+        .tarjeta--boton.color-acento-contenido.p-4.text-center.hcus-4
           .row.justify-content-center.mb-3.d-none.d-lg-block
             .col-4.bgimg5.text-center
               img.m-auto.w-75(src='@/assets/curso/temas/tema3/img33.svg')
           p En la primera columna se escriben los números del 0 al 9, frente a cada uno vamos a escribir un listado de elementos o cosas relacionadas con el problema en cuestión.
       .col-sm-12.col-md-4.col-lg-4.mb-4
-        .tarjeta--boton.color-acento-contenido.p-4.text-center.h-card-04
+        .tarjeta--boton.color-acento-contenido.p-4.text-center.hcus-4
           .row.justify-content-center.mb-3.d-none.d-lg-block
             .col-4.bgimg5.text-center
               img.m-auto.w-75(src='@/assets/curso/temas/tema3/img33.svg')
           p En la segunda columna debemos escribir un nuevo listado del 0 al 9 y frente a cada número acciones o verbos al azar.
       .col-sm-12.col-md-4.col-lg-4.mb-4
-        .tarjeta--boton.color-acento-contenido.p-4.text-center.h-card-04
+        .tarjeta--boton.color-acento-contenido.p-4.text-center.hcus-4
           .row.justify-content-center.mb-3.d-none.d-lg-block
             .col-4.bgimg5.text-center
               img.m-auto.w-75(src='@/assets/curso/temas/tema3/img33.svg')
@@ -570,7 +570,7 @@
                 td 9. Hablar
                 td.text-center 46
 
-    p  Las combinaciones de números de la columna 3 generan combinaciones para el desarrollo de ideas: el 70 por ejemplo es cultura y hablar: en este caso la idea puede ser generar #[i Pódcast] en los que la revista realice conversatorios cortos de cultura de forma periódica y atraer a un público específico.
+    p  Las combinaciones de números de la columna 3 generan combinaciones para el desarrollo de ideas: el 70 por ejemplo es cultura y hablar; en este caso la idea puede ser generar #[i Pódcast] en los que la revista realice conversatorios cortos de cultura de forma periódica y atraer a un público específico.
     p.mb-5 La combinación 21 es juegos y comer, en este caso se produce la idea de realizar juegos en línea con preguntas de gastronomía y generar como premio bonos en restaurantes de patrocinadores.
     .d-flex.mb-4.align-items-center
         img.w-card-icon(src="@/assets/curso/temas/tema3/img51.svg")
@@ -634,7 +634,7 @@
           .tarjeta.color-secundario.py-1.px-3(x="80.5%" y="61%" numero="")
             .h5.mb-0 ¿Reordenar? = ¿Invertir?
     p Puede utilizarse junto a otras técnicas en el proceso divergente de la generación de ideas.
-    p.mb-5 Para el desarrollo de esta técnica se deben seguir lo siguientes pasos:
+    p.mb-5 Para el desarrollo de esta técnica se deben seguir los siguientes pasos:
     .row.justify-content-center.mb-5
       .col-sm-12.col-md-6.col-lg-6
         .tarjeta-avatar

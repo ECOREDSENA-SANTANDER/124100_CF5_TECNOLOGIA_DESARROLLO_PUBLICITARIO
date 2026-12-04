@@ -8,7 +8,7 @@
       h1 Creatividad
     .row.justify-content-center.mb-5
       .col-sm-12.col-lg-1.d-none.d-lg-block
-        img(src='@/assets/curso/temas/tema1/img1.svg', alt='')
+        img(src='@/assets/curso/temas/tema1/img1.svg')
       .col-sm-12.col-lg-11
         p.mb-0 Existen casos en la naturaleza que evidencian su presencia en algunas especies; por ejemplo: el ave martín pescador atrapa peces poniendo como carnada frutas o pequeños insectos que consume su presa. El buitre-águila barbado, un ave carroñera que se eleva a una altura considerable para dejar caer huesos en zonas rocosas y de esta forma extraer la médula que es su alimento favorito por la alta concentración de proteína y grasas.
     figure

@@ -2,7 +2,7 @@ export default {
   global: {
     Name: 'Estrategia creativa',
     Description:
-      'En el ámbito de la publicidad y la comunicación, la creatividad se hace necesaria e indispensable, ya que los anunciantes están siempre en la búsqueda de agencias o publicistas que realicen para ellos anuncios que marquen la diferencia y den un toque de originalidad y diferenciación a sus productos frente a la competencia. Sin embargo, en la realización publicitaria la creatividad tiene cabida en todos los frentes: medios, estrategias, redacción de textos, creación de imágenes, <i>merchandising</i> y promoción de ventas.',
+      'En el ámbito de la publicidad y la comunicación, la creatividad se hace necesaria e indispensable, ya que los anunciantes están siempre en la búsqueda de agencias o publicistas que realicen para ellos anuncios que marquen la diferencia y den un toque de originalidad y diferenciación a sus productos frente a la competencia. Sin embargo, en la realización publicitaria, la creatividad tiene cabida en todos los frentes: medios, estrategias, redacción de textos, creación de imágenes, <i>merchandising</i> y promoción de ventas.',
     imagenBannerPrincipal: require('@/assets/curso/portada/banner-principal.png'),
     fondoBannerPrincipal: require('@/assets/curso/portada/fondo-banner-principal.svg'),
     imagenesDecorativasBanner: [
@@ -108,11 +108,6 @@ export default {
         titulo: 'Glosario',
       },
       {
-        nombreRuta: 'complementario',
-        icono: 'far fa-folder-open',
-        titulo: 'Material complementario',
-      },
-      {
         icono: 'fas fa-book',
         titulo: 'Referencias bibliográficas',
         nombreRuta: 'referencias',
@@ -134,28 +129,6 @@ export default {
       },
     ],
   },
-  complementario: [
-    {
-      tema: 'La Creatividad',
-      referencia:
-        'Ecosistema de recursos educativos digitales SENA. 2020. La Creatividad.',
-      tipo: 'Video',
-      link: 'https://www.youtube.com/watch?v=y-gvlyG4lkA',
-    },
-    {
-      tema: 'La estrategia creativa',
-      referencia:
-        'Ecosistema de recursos educativos digitales SENA.  2020.  Proceso creativo.',
-      tipo: 'Video',
-      link: 'https://www.youtube.com/watch?v=UAVe89VNWm4',
-    },
-    {
-      tema: 'Propuesta de valor.',
-      referencia: 'Nestle. 2011. Propuesta de valor.',
-      tipo: 'Infografía',
-      descarga: '/downloads/propuestadevalor_infografia.pdf',
-    },
-  ],
   glosario: [
     {
       termino: 'Aviso',
@@ -216,7 +189,6 @@ export default {
     {
       referencia:
         'Consumer truth. (2020). Técnicas de Insights. https://consumer-truth.com.pe/tecnicas-de-insights/',
-      link: 'https://consumer-truth.com.pe/tecnicas-de-insights/',
     },
     {
       referencia:
@@ -225,8 +197,6 @@ export default {
     {
       referencia:
         'Fundación Neuronilla para la Creatividad y la Innovación. (2020). Técnicas de Creatividad para la Innovación. https://neuronilla.com/desarrolla-creatividad/tecnicas-creatividad/',
-      link:
-        'https://neuronilla.com/desarrolla-creatividad/tecnicas-creatividad/',
     },
     {
       referencia:
@@ -235,8 +205,6 @@ export default {
     {
       referencia:
         'Publicidad y Promoción. (2010). El Proceso Creativo. https://publicidadypromocion2010.wordpress.com/2010/11/08/el-proceso-creativo/',
-      link:
-        'https://publicidadypromocion2010.wordpress.com/2010/11/08/el-proceso-creativo/',
     },
     {
       referencia:
@@ -245,8 +213,6 @@ export default {
     {
       referencia:
         'Reimers Design. (s.f.). Pequeño Diccionario del Diseñador. Consultado el 27 de mayo de 2020. https://losqueno.com/wp-content/uploads/2015/04/DICCIONARIO-DISE--O.pdf',
-      link:
-        'https://losqueno.com/wp-content/uploads/2015/04/DICCIONARIO-DISE--O.pdf',
     },
     {
       referencia:
@@ -265,12 +231,13 @@ export default {
       titulo: 'ECOSISTEMA DE RECURSOS EDUCATIVOS DIGITALES',
       autores: [
         {
-          nombre: 'Milady Tatiana Villamil Castellanos',
-          cargo: 'Responsable del ecosistema',
-          centro: 'Dirección General',
+          nombre: 'Claudia Johanna Gómez Pérez',
+          cargo:
+            'Profesional G06. Responsable Ecosistema Virtual de Recursos Educativos Digitales',
+          centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Claudia Johanna Gómez Pérez',
+          nombre: 'Edison Eduardo Mantilla Cuadros',
           cargo: 'Responsable de línea de producción',
           centro: 'Centro Agroturístico - Regional Santander',
         },
@@ -329,11 +296,6 @@ export default {
         {
           nombre: 'Lizeth Karina Manchego Suarez',
           cargo: 'Desarrolladora <i>full stack</i>',
-          centro: 'Centro Agroturístico - Regional Santander',
-        },
-        {
-          nombre: 'Lucenith Pinilla',
-          cargo: 'Desarrolladora <i>full stack</i> junior',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
