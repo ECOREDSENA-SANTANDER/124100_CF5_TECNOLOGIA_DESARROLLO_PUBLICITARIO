@@ -16,488 +16,546 @@ export default {
     ActividadController,
   },
   data: () => ({
-    parrafo: {
-      tema: 'Comprendiendo el diseño de presupuestos y estrategias de ahorro',
-      titulo: 'Completar frases',
-      introduccion:
-        '<b> Objetivo:</b> identificar conceptos clave relacionados con el presupuesto personal, la cultura del ahorro y la planificación financiera.',
-      instruccion:
-        'Complete correctamente los enunciados con la palabra que falta según los contenidos estudiados en el componente formativo.',
-      imagen: require('@/assets/actividad/imagen5.png'),
-      barajarPreguntas: true,
-      textos: [
-        {
-          id: 1,
-          texto:
-            'El [respuesta] personal es una herramienta que permite proyectar ingresos y egresos para mantener la estabilidad económica.',
-          respuesta: 'presupuesto',
-        },
-        {
-          id: 2,
-          texto:
-            'La constancia en el cumplimiento del presupuesto refleja un alto nivel de [respuesta] financiera.',
-          respuesta: 'disciplina',
-        },
-        {
-          id: 3,
-          texto:
-            'Ahorrar no es lo que sobra, sino lo que se [respuesta] guardar antes de gastar.',
-          respuesta: 'planifica',
-        },
-        {
-          id: 4,
-          texto:
-            'Un gasto innecesario que puede eliminarse sin afectar la calidad de vida básica se denomina gasto [respuesta].',
-          respuesta: 'discrecional',
-        },
-        {
-          id: 5,
-          texto:
-            'La cultura del ahorro promueve el uso responsable de los [respuesta] disponibles.',
-          respuesta: 'recursos',
-        },
-        {
-          id: 6,
-          texto:
-            'El estado de [respuesta] personales permite analizar la relación entre ingresos y egresos en un periodo determinado.',
-          respuesta: 'resultados',
-        },
-        {
-          id: 7,
-          texto:
-            'Cuando los ingresos son mayores que los egresos se generan una [respuesta] que puede destinarse al ahorro.',
-          respuesta: 'utilidad',
-        },
-        {
-          id: 8,
-          texto:
-            'Uno de los beneficios de ejecutar un presupuesto es la reducción del [respuesta] financiero.',
-          respuesta: 'estrés',
-        },
-        {
-          id: 9,
-          texto:
-            'Evitar gastos impulsivos y mantener límites presupuestales refleja [respuesta] financiera.',
-          respuesta: 'disciplina',
-        },
-        {
-          id: 10,
-          texto:
-            'Contar con un fondo de [respuesta] permite enfrentar gastos inesperados sin afectar el presupuesto.',
-          respuesta: 'emergencia',
-        },
-      ],
-    },
     cuestionario: {
       tema: 'Nombre del CF',
       titulo: 'Cuestionario',
       introduccion:
-        '<b> Objetivo:</b> Evaluar la comprensión y el uso adecuado de las herramientas básicas en la ventana <em>Board</em> del <em>software</em> EAGLE.',
+        '<b> Objetivo:</b> verificar la comprensión de la creatividad, las técnicas creativas y los elementos de la estrategia para desarrollar el concepto creativo de una campaña.',
       barajarPreguntas: true,
-      titulo_aprobado: '¡BUEN TRABAJO!..',
-      titulo_reprobado: 'VUELVA A INTENTARLO..',
+      titulo_aprobado: '¡BUEN TRABAJO!',
+      titulo_reprobado: 'VUELVA A INTENTARLO',
       preguntas: [
         {
           id: 1,
           texto:
-            '¿Cuál es la función principal de la herramienta <em>Layer</em> en la ventana <em>Board</em>?',
+            '¿Cómo se puede fortalecer la creatividad de un equipo publicitario?',
           imagen: require('@/assets/actividad/imagen1.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto:
+                'Mediante la repetición exclusiva de soluciones anteriores.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto:
-                'Seleccionar y editar capas que identifican márgenes, pistas y componentes.',
-              esCorrecta: true,
+              texto: 'Mediante la selección de ideas sin realizar pruebas.',
+              esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Ajustar automáticamente las pistas de cada componente.',
-              esCorrecta: false,
+              texto:
+                'Mediante la práctica, la estimulación y el ensayo de alternativas.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'Modificar el tamaño de los componentes.',
+              texto: 'Mediante la asignación de ideas a una sola persona.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los elementos de la estrategia creativa.',
+          mensaje_incorrecto:
+            'Revise los contenidos sobre creatividad y estrategia creativa para fortalecer su comprensión.',
         },
         {
           id: 2,
           texto:
-            '¿Qué herramienta permite agregar texto en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen1.png'),
+            'Un equipo genera numerosas propuestas en pocos minutos. ¿Qué aspecto del proceso creativo aplica?',
+          imagen: require('@/assets/actividad/imagen2.png'),
           barajarRespuestas: true,
           opciones: [
-            {
-              id: 'a',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: '<em>Auto</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: '<em>Text</em>',
-              esCorrecta: true,
-            },
-            {
-              id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
-            },
+            { id: 'a', texto: 'Fluidez.', esCorrecta: true },
+            { id: 'b', texto: 'Flexibilidad.', esCorrecta: false },
+            { id: 'c', texto: 'Originalidad.', esCorrecta: false },
+            { id: 'd', texto: 'Ejecución.', esCorrecta: false },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los elementos de la estrategia creativa.',
+          mensaje_incorrecto:
+            'Revise los contenidos sobre creatividad y estrategia creativa para fortalecer su comprensión.',
         },
         {
           id: 3,
-          texto: '¿Para qué sirve la herramienta <em>Show</em> en EAGLE?',
-          imagen: require('@/assets/actividad/imagen1.png'),
+          texto:
+            'Una agencia adapta una idea inicial a un cambio en las condiciones de la campaña. ¿Qué capacidad demuestra?',
+          imagen: require('@/assets/actividad/imagen3.png'),
           barajarRespuestas: true,
           opciones: [
-            {
-              id: 'a',
-              texto: 'Para borrar conexiones.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto:
-                'Para cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'Para agregar nuevas capas.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Para resaltar conexiones de pines.',
-              esCorrecta: true,
-            },
+            { id: 'a', texto: 'Fluidez.', esCorrecta: false },
+            { id: 'b', texto: 'Originalidad.', esCorrecta: false },
+            { id: 'c', texto: 'Ejecución.', esCorrecta: false },
+            { id: 'd', texto: 'Flexibilidad.', esCorrecta: true },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los elementos de la estrategia creativa.',
+          mensaje_incorrecto:
+            'Revise los contenidos sobre creatividad y estrategia creativa para fortalecer su comprensión.',
         },
         {
           id: 4,
           texto:
-            '¿Qué botón se utiliza para cambiar entre las ventanas <em>Schematic</em> y <em>Board</em>?',
+            '¿Qué aspecto del proceso creativo permite materializar una idea con los recursos disponibles?',
+          imagen: require('@/assets/actividad/imagen4.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'Fluidez.', esCorrecta: false },
+            { id: 'b', texto: 'Ejecución.', esCorrecta: true },
+            { id: 'c', texto: 'Originalidad.', esCorrecta: false },
+            { id: 'd', texto: 'Flexibilidad.', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los elementos de la estrategia creativa.',
+          mensaje_incorrecto:
+            'Revise los contenidos sobre creatividad y estrategia creativa para fortalecer su comprensión.',
+        },
+        {
+          id: 5,
+          texto:
+            'Antes de generar propuestas para una campaña, ¿qué documento orienta el diagnóstico del problema?',
+          imagen: require('@/assets/actividad/imagen5.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'El racional creativo definitivo.',
+              esCorrecta: false,
+            },
+            { id: 'b', texto: 'El *brief*.', esCorrecta: true },
+            {
+              id: 'c',
+              texto: 'La pieza publicitaria final.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'El informe de evaluación de la campaña.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los elementos de la estrategia creativa.',
+          mensaje_incorrecto:
+            'Revise los contenidos sobre creatividad y estrategia creativa para fortalecer su comprensión.',
+        },
+        {
+          id: 6,
+          texto:
+            'Durante la generación de ideas en una lluvia de ideas, ¿qué regla debe aplicar el equipo?',
+          imagen: require('@/assets/actividad/imagen6.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Seleccionar inmediatamente la primera propuesta.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Descartar las ideas poco habituales al formularlas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Evaluar la rentabilidad antes de registrar cada idea.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Aceptar las propuestas sin criticarlas en esa etapa.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los elementos de la estrategia creativa.',
+          mensaje_incorrecto:
+            'Revise los contenidos sobre creatividad y estrategia creativa para fortalecer su comprensión.',
+        },
+        {
+          id: 7,
+          texto:
+            'Después de generar ideas mediante una lluvia de ideas, ¿qué acción corresponde a la evaluación?',
+          imagen: require('@/assets/actividad/imagen7.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Aplicar criterios de factibilidad y rentabilidad.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'Realizar el calentamiento inicial del grupo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Establecer el tiempo de generación de propuestas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Registrar ideas sin aplicar criterios de selección.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los elementos de la estrategia creativa.',
+          mensaje_incorrecto:
+            'Revise los contenidos sobre creatividad y estrategia creativa para fortalecer su comprensión.',
+        },
+        {
+          id: 8,
+          texto:
+            'Una agencia combina distintas técnicas, medios y mensajes en una matriz. ¿Qué técnica utiliza?',
+          imagen: require('@/assets/actividad/imagen8.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'Mapas mentales.', esCorrecta: false },
+            { id: 'b', texto: 'El arte de preguntar.', esCorrecta: false },
+            { id: 'c', texto: 'Análisis morfológico.', esCorrecta: true },
+            { id: 'd', texto: 'Analogías.', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los elementos de la estrategia creativa.',
+          mensaje_incorrecto:
+            'Revise los contenidos sobre creatividad y estrategia creativa para fortalecer su comprensión.',
+        },
+        {
+          id: 9,
+          texto:
+            '¿Qué acción caracteriza la técnica creativa de las analogías?',
+          imagen: require('@/assets/actividad/imagen9.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Ordenar las propuestas según su costo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Registrar las ideas sin establecer relaciones.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Clasificar al público por edad exclusivamente.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Relacionar el problema con situaciones de otros campos.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los elementos de la estrategia creativa.',
+          mensaje_incorrecto:
+            'Revise los contenidos sobre creatividad y estrategia creativa para fortalecer su comprensión.',
+        },
+        {
+          id: 10,
+          texto:
+            'Un equipo cruza al azar aspectos de varios bloques para obtener ideas inusuales. ¿Qué técnica aplica?',
+          imagen: require('@/assets/actividad/imagen10.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'El arte de preguntar.', esCorrecta: false },
+            {
+              id: 'b',
+              texto: 'Conexiones morfológicas forzadas.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Lluvia de ideas en su etapa de calentamiento.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Descripción del público objetivo.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los elementos de la estrategia creativa.',
+          mensaje_incorrecto:
+            'Revise los contenidos sobre creatividad y estrategia creativa para fortalecer su comprensión.',
+        },
+        {
+          id: 11,
+          texto:
+            '¿Cuál es la finalidad de la técnica denominada el arte de preguntar?',
           imagen: require('@/assets/actividad/imagen1.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Text</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: '<em>Board</em>',
-              esCorrecta: true,
-            },
-            {
-              id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 5,
-          texto: '¿Qué permite hacer la herramienta <em>Route</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
               texto:
-                'Enrutar manualmente las pistas que no se ajustaron automáticamente.',
-              esCorrecta: true,
+                'Reducir la exploración a una solución previamente elegida.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Resaltar las conexiones de los pines.',
+              texto: 'Establecer el costo final de las piezas publicitarias.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Crear una nueva capa en el diseño.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
               texto:
-                'Cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 6,
-          texto:
-            '¿Qué función tiene la herramienta <em>Auto</em> en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Borrar componentes.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Ajustar automáticamente las pistas en cada componente.',
+                'Ampliar las perspectivas desde las cuales se aborda un problema.',
               esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'Crear nuevas conexiones de pines.',
-              esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Seleccionar y editar capas.',
+              texto: 'Seleccionar un medio antes de conocer el problema.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 7,
-          texto:
-            '¿Cuál es una recomendación al ubicar los componentes en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Colocar los componentes en un solo bloque.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Agrupar los componentes en bloques funcionales.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'Alinear todos los terminales a la derecha.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Colocar los terminales lo más alejados posible.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 8,
-          texto:
-            '¿Cuál de las siguientes capas se utiliza para añadir texto en el diseño?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'bValues',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 9,
-          texto:
-            'La herramienta <em>Text</em> en la ventana <em>Board</em> solo permite cambiar el color de las capas.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 10,
-          texto:
-            'La herramienta <em>Layer</em> permite seleccionar y editar capas para definir márgenes, pistas y componentes.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 11,
-          texto:
-            'El botón "<em>BOARD</em>" en EAGLE solo sirve para borrar componentes en el diseño.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los elementos de la estrategia creativa.',
+          mensaje_incorrecto:
+            'Revise los contenidos sobre creatividad y estrategia creativa para fortalecer su comprensión.',
         },
         {
           id: 12,
           texto:
-            'La herramienta <em>Show</em> permite resaltar conexiones para facilitar la identificación de redes.',
+            'Un equipo combina elementos de un producto con verbos mediante números seleccionados al azar. ¿Qué técnica aplica?',
+          imagen: require('@/assets/actividad/imagen2.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'Listas cruzadas.', esCorrecta: false },
+            { id: 'b', texto: 'Analogías.', esCorrecta: true },
+            { id: 'c', texto: 'Mapas mentales.', esCorrecta: false },
+            { id: 'd', texto: 'Lluvia de ideas.', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los elementos de la estrategia creativa.',
+          mensaje_incorrecto:
+            'Revise los contenidos sobre creatividad y estrategia creativa para fortalecer su comprensión.',
+        },
+        {
+          id: 13,
+          texto:
+            '¿Para qué se emplean los mapas mentales en el proceso creativo?',
           imagen: require('@/assets/actividad/imagen3.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
+              texto: 'Medir los contactos efectivos de una campaña.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 13,
-          texto:
-            'La función <em>Auto</em> se utiliza para enrutado automático en la ventana <em>Board</em>.',
-          imagen: require('@/assets/actividad/imagen4.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
+              texto: 'Explorar el problema y generar ideas relacionadas.',
               esCorrecta: true,
             },
             {
-              id: 'b',
-              texto: 'Falso',
+              id: 'c',
+              texto: 'Determinar la frecuencia de una pauta.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Definir el presupuesto final de producción.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los elementos de la estrategia creativa.',
+          mensaje_incorrecto:
+            'Revise los contenidos sobre creatividad y estrategia creativa para fortalecer su comprensión.',
         },
         {
           id: 14,
           texto:
-            'La herramienta <em>Route</em> en la ventana <em>Board</em> ajusta automáticamente todas las pistas del diseño.',
+            'Una activación busca acercarse directamente a personas específicas. ¿A qué tipo de objetivos corresponde?',
           imagen: require('@/assets/actividad/imagen4.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Objetivos de cobertura masiva.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
+              texto: 'Objetivos de frecuencia de pauta masiva.',
+              esCorrecta: false,
+            },
+            { id: 'c', texto: 'Objetivos BTL.', esCorrecta: true },
+            {
+              id: 'd',
+              texto: 'Objetivos de puntos brutos de rating.',
+              esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los elementos de la estrategia creativa.',
+          mensaje_incorrecto:
+            'Revise los contenidos sobre creatividad y estrategia creativa para fortalecer su comprensión.',
         },
         {
           id: 15,
           texto:
-            'Es recomendable organizar los componentes en bloques funcionales como transformación y filtrado en la ventana <em>Board</em>.',
-          imagen: require('@/assets/actividad/imagen4.png'),
+            '¿Qué distingue al *target* comunicacional de una segmentación básica del mercado?',
+          imagen: require('@/assets/actividad/imagen5.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto:
+                'Profundiza en comportamientos, gustos, intereses y deseos.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Clasifica exclusivamente por edad y ubicación.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Agrupa consumidores según la inversión publicitaria.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Describe únicamente las características del producto.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Ha identificado correctamente los elementos de la estrategia creativa.',
+          mensaje_incorrecto:
+            'Revise los contenidos sobre creatividad y estrategia creativa para fortalecer su comprensión.',
+        },
+        {
+          id: 16,
+          texto:
+            'Al redactar el *target* comunicacional, ¿qué información permite comprender mejor al consumidor?',
+          imagen: require('@/assets/actividad/imagen6.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Costos de producción y márgenes de ganancia.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Cronograma de diseño y presupuesto de pauta.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Cantidad de piezas y formatos de impresión.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Rutinas, hábitos de consumo, proyectos e intereses.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los elementos de la estrategia creativa.',
+          mensaje_incorrecto:
+            'Revise los contenidos sobre creatividad y estrategia creativa para fortalecer su comprensión.',
+        },
+        {
+          id: 17,
+          texto:
+            'Una propuesta creativa resulta llamativa, pero el público no comprende su relación con la marca. ¿Qué característica debe fortalecerse?',
+          imagen: require('@/assets/actividad/imagen7.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'Claridad.', esCorrecta: true },
+            { id: 'b', texto: 'Fluidez.', esCorrecta: false },
+            { id: 'c', texto: 'Frecuencia.', esCorrecta: false },
+            { id: 'd', texto: 'Cobertura.', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los elementos de la estrategia creativa.',
+          mensaje_incorrecto:
+            'Revise los contenidos sobre creatividad y estrategia creativa para fortalecer su comprensión.',
+        },
+        {
+          id: 18,
+          texto:
+            'Un producto consolidado necesita mantenerse presente en la memoria del consumidor. ¿Qué comunicación corresponde a su etapa de madurez?',
+          imagen: require('@/assets/actividad/imagen8.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'Lanzamiento.', esCorrecta: false },
+            { id: 'b', texto: 'Relanzamiento.', esCorrecta: false },
+            { id: 'c', texto: 'Prueba de mercado.', esCorrecta: false },
+            { id: 'd', texto: 'Recordación.', esCorrecta: true },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los elementos de la estrategia creativa.',
+          mensaje_incorrecto:
+            'Revise los contenidos sobre creatividad y estrategia creativa para fortalecer su comprensión.',
+        },
+        {
+          id: 19,
+          texto:
+            'Una campaña busca despertar ternura y compasión mediante su mensaje. ¿Qué tono corresponde a esta intención?',
+          imagen: require('@/assets/actividad/imagen9.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'Racional.', esCorrecta: false },
+            { id: 'b', texto: 'Emotivo.', esCorrecta: true },
+            { id: 'c', texto: 'Comunicacional.', esCorrecta: false },
+            { id: 'd', texto: 'Humorístico.', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los elementos de la estrategia creativa.',
+          mensaje_incorrecto:
+            'Revise los contenidos sobre creatividad y estrategia creativa para fortalecer su comprensión.',
+        },
+        {
+          id: 20,
+          texto:
+            '¿Qué función cumple el racional creativo en el desarrollo de la estrategia?',
+          imagen: require('@/assets/actividad/imagen10.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Sustituir el concepto creativo por una lista de medios.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Registrar exclusivamente los costos de producción.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Integrar la información de la estrategia en una idea concreta y estructurada.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Definir el público sin considerar la investigación.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Ha identificado correctamente los elementos de la estrategia creativa.',
+          mensaje_incorrecto:
+            'Revise los contenidos sobre creatividad y estrategia creativa para fortalecer su comprensión.',
         },
       ],
-      mensaje_final_aprobado: '¡Excelente! Ha superado la actividad.',
+      mensaje_final_aprobado:
+        'Ha alcanzado al menos el 70 % de respuestas correctas. Continúe aplicando los conocimientos sobre estrategia creativa en el desarrollo de campañas publicitarias.',
       mensaje_final_reprobado:
-        'Le recomendamos volver a revisar el componente formativo e intentar nuevamente la actividad didáctica.',
+        'Aún no ha alcanzado el 70 % de respuestas correctas. Repase los contenidos sobre creatividad, técnicas creativas y concepto creativo; luego, realice nuevamente el cuestionario.',
     },
   }),
 }

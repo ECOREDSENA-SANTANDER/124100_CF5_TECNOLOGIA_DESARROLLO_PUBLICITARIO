@@ -2,17 +2,16 @@
 .curso-main-container.pb-3
   BannerInterno(icono="fas fa-sitemap" titulo="Síntesis")
   .container.tarjeta.tarjeta--blanca.p-4.p-md-5
-    p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris eu tincidunt erat. 
-    
+    p.mb-5 La creatividad es la capacidad de generar ideas originales y valiosas. Existen varias definiciones de creatividad, que pueden ser psicológicas, cognitivas y sociales. El proceso creativo se compone de preparación, incubación, iluminación y verificación. Para facilitar este proceso, se utilizan diversas técnicas creativas como el #[i brainstorming], mapa mental, SCAMPER y pensamiento lateral. En cuanto a la estrategia creativa, su desarrollo implica análisis del contexto, definición de objetivos, identificación del #[i target] comunicacional y desarrollo del concepto creativo. Los objetivos buscan aumentar el reconocimiento de marca, generar leads, impulsar ventas y cambiar percepciones, mientras que el #[i target] comunicacional se centra en el público objetivo. El concepto creativo es la idea central que guía toda la campaña.
 
     .row.justify-content-center
-      .col-lg-10.mb-5.bgs.p-4.brad
+      .col-lg-12.mb-5
         figure
-          img(src="@/assets/curso/sintesis.svg", alt="Descripción imagen")
+          img(src="@/assets/curso/temas/sintesis.svg", alt="alt")
       .col-auto
         a.anexo.mb-5(:href="obtenerLink('/downloads/Sintesis.pdf')" target="_blank")
           .anexo__icono
-            img(src="@/assets/bullets/icono-pdf.svg")
+            img(src="@/assets/template/icono-pdf.svg")
           .anexo__texto
             p Anexo. Síntesis
 
